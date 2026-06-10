@@ -108,7 +108,7 @@ export default function SensorConverterPage() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gray-950 text-gray-100 font-mono">
+    <div className="min-h-screen bg-gray-1050 text-gray-100 font-mono">
       {/* tight header */}
       <header className="border-b border-gray-800 px-6 py-4 flex items-center gap-3">
         <div className="w-8 h-8 rounded bg-emerald-600 flex items-center justify-center text-xs font-bold">
